@@ -2,6 +2,10 @@
 title: VEYRO
 ---
 
+<style>
+body{background:#0c0c0c;color:#f3f3f3}.markdown-body{color:#f3f3f3;background:none;max-width:1000px;margin:0 auto}.markdown-body a{color:#fff;text-decoration:underline}.markdown-body>h1:first-child,.markdown-body thead{display:none}.markdown-body h1,.markdown-body h2{border-color:#333}.markdown-body table tr,.markdown-body table tr:nth-child(2n){background:#171717;border-color:#333}.markdown-body table td{border-color:#333}.markdown-body img{background:none;border-radius:10px}.markdown-body blockquote{color:#b2b2b2;border-color:#4c4c4c}
+</style>
+
 <div align="center" markdown="1">
 
 <img src="imagens/logo.svg" width="96" alt="Logo do VEYRO">
